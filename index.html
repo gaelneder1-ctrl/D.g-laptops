@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>D.g laptops</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- SPLASH / PANTALLA DE INICIO -->
+  <section id="splash" class="splash">
+    <div class="splash-content">
+      <img src="logo.png" alt="D.g laptops" class="splash-logo">
+      <h1>Bienvenido a D.g laptops</h1>
+      <p>Descubre las mejores laptops gaming y profesionales.</p>
+      <button id="enter-btn" class="enter-btn">Ir a la página</button>
+    </div>
+  </section>
+
+  <!-- HEADER -->
+  <header>
+    <h1>D.g laptops</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#hero-laptops">Laptops</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero-laptops" class="hero">
+    <div class="hero-text">
+      <img src="logo.png" alt="D.g laptops logo" class="hero-logo">
+      <h2>Las Mejores Laptops Gaming y Profesionales</h2>
+      <p>Potencia, velocidad y diseño profesional.</p>
+      <a href="#contacto" class="btn">Solicitar Ahora</a>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="container" id="laptops">
+    <h2 class="title">Laptops Destacadas</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="descarga (1).jpeg">
+        <div class="card-content">
+          <h3>Asus ROG Strix G16</h3>
+          <p>Intel i9, NVIDIA RTX 4070 y pantalla 240Hz.</p>
+          <span class="price">$85,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (2).jpeg">
+        <div class="card-content">
+          <h3>Razer Blade 16</h3>
+          <p>Diseño premium y alto rendimiento para juegos.</p>
+          <span class="price">$160,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (3).jpeg">
+        <div class="card-content">
+          <h3>MacBook Pro 16"</h3>
+          <p>Chip M3 Pro, ideal para diseño, edición y desarrollo.</p>
+          <span class="price">$117,999</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (4).jpeg">
+        <div class="card-content">
+          <h3>Dell XPS 15</h3>
+          <p>Pantalla OLED y construcción elegante para profesionales.</p>
+          <span class="price">$120,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (5).jpeg">
+        <div class="card-content">
+          <h3>Lenovo Legion 5 Pro</h3>
+          <p>Potencia gaming con refrigeración avanzada.</p>
+          <span class="price">$75,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (6).jpeg">
+        <div class="card-content">
+          <h3>HP Omen 16</h3>
+          <p>Equilibrio entre gaming y productividad para streaming.</p>
+          <span class="price">$135,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (7).jpeg">
+        <div class="card-content">
+          <h3>Acer Predator Helios 300</h3>
+          <p>Experiencia gamer con alto rendimiento costo-beneficio.</p>
+          <span class="price">$130,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (8).jpeg">
+        <div class="card-content">
+          <h3>MSI Stealth 16</h3>
+          <p>Portable y potente, perfecto para creadores de contenido.</p>
+          <span class="price">$210,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (9).jpeg">
+        <div class="card-content">
+          <h3>Gigabyte AERO 17 HDR</h3>
+          <p>Pantalla Mini-LED HDR y GPU profesional para diseño.</p>
+          <span class="price">$138,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (10).jpeg">
+        <div class="card-content">
+          <h3>MacBook Air M2</h3>
+          <p>Ultraligera con chip M2, ideal para movilidad y productividad.</p>
+          <span class="price">$95,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (11).jpeg">
+        <div class="card-content">
+          <h3>Asus TUF Gaming A15</h3>
+          <p>Rendimiento gaming estable y buena relación precio/rendimiento.</p>
+          <span class="price">$70,000</span>
+        </div>
+      </div>
+      <div class="card">
+        <img src="descarga (12).jpeg">
+        <div class="card-content">
+          <h3>Samsung Galaxy Book3 Pro</h3>
+          <p>Diseño fino, pantalla AMOLED y excelente conectividad.</p>
+          <span class="price">$140,000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO -->
+  <section class="form-section" id="contacto">
+    <h2>Solicitar Información</h2>
+    <form id="formulario">
+      <div class="form-grid">
+        <input type="text" id="nombre" placeholder="Tu Nombre" required>
+        <input type="email" id="correo" placeholder="Tu Correo" required>
+        <input type="tel" id="telefono" placeholder="Tu Teléfono" required>
+        <select id="tipo-laptop" required>
+          <option value="">Selecciona el modelo de laptop</option>
+          <option value="rog">Asus ROG Strix G16</option>
+          <option value="razer">Razer Blade 16</option>
+          <option value="macbook">MacBook Pro 16"</option>
+          <option value="xps">Dell XPS 15</option>
+          <option value="legion">Lenovo Legion 5 Pro</option>
+          <option value="omen">HP Omen 16</option>
+          <option value="predator">Acer Predator Helios 300</option>
+          <option value="stealth">MSI Stealth 16</option>
+          <option value="aero">Gigabyte AERO 17 HDR</option>
+          <option value="air-m2">MacBook Air M2</option>
+          <option value="tuf-a15">Asus TUF Gaming A15</option>
+          <option value="galaxy-book3">Samsung Galaxy Book3 Pro</option>
+        </select>
+        <select id="uso-principal" required>
+          <option value="">Selecciona el uso principal</option>
+          <option value="gaming">Gaming</option>
+          <option value="produccion">Producción y edición</option>
+          <option value="programacion">Programación y desarrollo</option>
+          <option value="oficina">Oficina y estudios</option>
+          <option value="multimedia">Multimedia y streaming</option>
+        </select>
+        <input type="text" id="presupuesto" placeholder="Presupuesto aproximado" required>
+      </div>
+      <textarea id="mensaje" placeholder="Cuéntanos más: uso, características que buscas y detalles de tu compra" required></textarea>
+      <button type="submit">Enviar Solicitud</button>
+    </form>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="video-section" id="video">
+    <h2>Videos de algunas de nuestras laptops</h2>
+    <div class="video-container">
+      <video controls>
+        <source src="video0.mp4" type="video/mp4">
+        Tu navegador no soporta la reproducción de video.
+      </video>
+    </div>
+  </section>
+
+  <footer>
+    <p>D.g laptops</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
